@@ -20,7 +20,7 @@
     "@rehype-pretty/transformers": "^0.13.2",
     "@tailwindcss/typography": "^0.5.19",
     "@tailwindcss/vite": "^4.1.17",
-    "astro": "^5.16.4",
+    "astro": "^5.18.1",
     "astro-embed": "^0.8.0",
     "daisyui": "^5.5.8",
     "rehype-pretty-code": "^0.14.1",
